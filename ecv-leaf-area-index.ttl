@@ -1,0 +1,10 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:ecv-leaf-area-index
+    a ev:EssentialVariable, ev:EssentialClimateVariable, ev:LandClimateVariable, ev:BiologicalLandClimateVariable, skos:Concept ;
+    skos:prefLabel "Leaf Area Index"@en ;
+    skos:inScheme ev:ecv-scheme ;
+    dcterms:subject "Land"@en ;
+    dcterms:source <https://gcos.wmo.int/site/global-climate-observing-system-gcos/essential-climate-variables/leaf-area-index> .

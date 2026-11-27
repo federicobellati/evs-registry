@@ -1,0 +1,10 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:ecv-upper-air-water-vapour
+    a ev:EssentialVariable, ev:EssentialClimateVariable, ev:AtmosphericClimateVariable, ev:UpperAtmosphereClimateVariable, skos:Concept ;
+    skos:prefLabel "Upper-air Water Vapour"@en ;
+    skos:inScheme ev:ecv-scheme ;
+    dcterms:subject "Atmosphere"@en ;
+    dcterms:source <https://gcos.wmo.int/site/global-climate-observing-system-gcos/essential-climate-variables/upper-air-water-vapour> .

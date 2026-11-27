@@ -1,0 +1,10 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:ecv-ocean-colour
+    a ev:EssentialVariable, ev:EssentialClimateVariable, ev:OceanClimateVariable, ev:BiogeochemicalOceanClimateVariable, skos:Concept ;
+    skos:prefLabel "Ocean Colour"@en ;
+    skos:inScheme ev:ecv-scheme ;
+    dcterms:subject "Ocean"@en ;
+    dcterms:source <https://gcos.wmo.int/site/global-climate-observing-system-gcos/essential-climate-variables/ocean-colour> .

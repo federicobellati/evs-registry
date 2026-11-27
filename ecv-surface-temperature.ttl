@@ -1,0 +1,10 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:ecv-surface-temperature
+    a ev:EssentialVariable, ev:EssentialClimateVariable, ev:AtmosphericClimateVariable, ev:SurfaceAtmosphericClimateVariable, skos:Concept ;
+    skos:prefLabel "Surface Temperature"@en ;
+    skos:inScheme ev:ecv-scheme ;
+    dcterms:subject "Atmosphere"@en ;
+    dcterms:source <https://gcos.wmo.int/site/global-climate-observing-system-gcos/essential-climate-variables/surface-temperature> .

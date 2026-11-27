@@ -1,0 +1,9 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:ebv-species-distributions
+    a ev:EssentialVariable, ev:EssentialBiodiversityVariable, ev:SpeciesPopulationsBiodiversityVariable, skos:Concept ;
+    skos:prefLabel "Species distributions"@en ;
+    skos:inScheme ev:ebv-scheme ;
+    dcterms:source <https://geobon.org/ebvs/what-are-ebvs/> .

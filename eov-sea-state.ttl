@@ -1,0 +1,9 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:eov-sea-state
+    a ev:EssentialVariable, ev:EssentialOceanVariable, ev:PhysicalOceanVariable, skos:Concept ;
+    skos:prefLabel "Sea state"@en ;
+    skos:inScheme ev:eov-scheme ;
+    dcterms:source <https://goosocean.org/what-we-do/framework/essential-ocean-variables/>, <https://goosocean.org/document/17462> .

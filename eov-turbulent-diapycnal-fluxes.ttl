@@ -1,0 +1,10 @@
+@prefix ev:      <https://example.org/ev/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+ev:eov-turbulent-diapycnal-fluxes
+    a ev:EssentialVariable, ev:EssentialOceanVariable, ev:PhysicalOceanVariable, skos:Concept ;
+    skos:prefLabel "Turbulent diapycnal fluxes"@en ;
+    skos:inScheme ev:eov-scheme ;
+    dcterms:description "Pilot EOV in the GOOS list consulted on 26 November 2026."@en ;
+    dcterms:source <https://goosocean.org/what-we-do/framework/essential-ocean-variables/> .

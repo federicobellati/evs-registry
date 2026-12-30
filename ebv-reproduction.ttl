@@ -1,9 +1,10 @@
-@prefix ev:      <https://example.org/ev/> .
+@prefix sapev:   <https://w3id.org/cnr-ismar/sap/essential-variable/1.0.0/> .
+@prefix evsreg:  <https://w3id.org/cnr-ismar/evs-registry/> .
 @prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
-ev:ebv-reproduction
-    a ev:EssentialVariable, ev:EssentialBiodiversityVariable, ev:SpeciesTraitsBiodiversityVariable, skos:Concept ;
+evsreg:ebv-reproduction
+    a sapev:EssentialVariable, sapev:EssentialBiodiversityVariable, sapev:SpeciesTraitsBiodiversityVariable, skos:Concept ;
     skos:prefLabel "Reproduction"@en ;
-    skos:inScheme ev:ebv-scheme ;
+    skos:inScheme sapev:ebv-scheme ;
     dcterms:source <https://geobon.org/ebvs/what-are-ebvs/> .
